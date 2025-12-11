@@ -1,0 +1,8 @@
+# Build configuration for Render
+# This file tells Render how to build your application
+
+# Build command
+buildCommand = "npm install && npm run build"
+
+# Start command (not used for static sites, but good to have)
+startCommand = "npm run preview"
